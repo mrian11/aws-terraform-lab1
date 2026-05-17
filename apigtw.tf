@@ -191,7 +191,7 @@ module "cors_course_id" {
   api_resource_id = aws_api_gateway_resource.course_id.id
 }
 
-# ----------------- DEPLOYMENT & STAGE -----------------
+
 resource "aws_api_gateway_deployment" "api_deploy" {
   depends_on = [
     aws_api_gateway_integration.get_authors_lambda,

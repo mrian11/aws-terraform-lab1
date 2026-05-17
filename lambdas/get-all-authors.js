@@ -5,7 +5,7 @@ exports.handler = async (event) => {
   try {
     const params = { TableName: process.env.TABLE_NAME };
     const data = await dynamodb.scan(params);
-    
+    throw new Error("Проблема брат, не тупи, не працює")
     const authors = data.Items.map(item => ({
       id: item.id.S, 
       firstName: item.firstName.S, 
